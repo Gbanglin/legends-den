@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legends' Den, Wa</title>
+<meta name="description" content="Legends' Den is an events centre in Wa, Upper West Region, Ghana. Plan your seating and send an enquiry for a wedding, meeting, party or other event.">
+<meta property="og:title" content="Legends' Den, events centre in Wa">
+<meta property="og:description" content="Plan your seating and ask about a date.">
+<meta name="author" content="Shitou">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#171b4d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23262e8a'/%3E%3Cpath d='M6 7v18h10M17 7v18h3a9 9 0 0 0 0-18z' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Legends' Den","address":{"@type":"PostalAddress","addressLocality":"Wa","addressRegion":"Upper West Region","addressCountry":"GH"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <img id="main-photo" src="https://images.unsplash.com/photo-1783314867628-220ab03cac99?w=1600&amp;q=65&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1783314867628-220ab03cac99?w=800&amp;q=65&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1783314867628-220ab03cac99?w=1600&amp;q=65&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1783314867628-220ab03cac99?w=2400&amp;q=65&amp;auto=format&amp;fit=crop 2400w" sizes="100vw" alt="A modern ballroom with round tables laid for a formal dinner" fetchpriority="high">
+  <nav aria-label="Main">
+    <a class="brand" href="#top" id="top">Legends' Den</a>
+    <div class="links">
+      <a href="#events">Events</a><a href="#seating">Seating</a><a href="#dates">Dates</a><a href="#find">Find us</a>
+    </div>
+    <a class="btn coral small" href="#enquire">Ask about a date</a>
+  </nav>
+  <div class="intro">
+    <h1>Legends' Den</h1>
+    <div>
+      <p>An events centre in Wa, Upper West Region, for weddings, meetings, parties and every other gathering that needs a proper room.</p>
+      <p class="acts"><a class="btn coral" href="#enquire">Ask about a date</a><a class="btn line" href="#seating">Plan your seating</a></p>
+    </div>
+  </div>
+  <small id="stock">Stock photo, not our hall</small>
+</header>
+
+<main id="main">
+<section class="band" id="events">
+  <h2>What people gather for</h2>
+  <p class="lead">Each kind of event asks something different of a hall. These are the things worth settling early.</p>
+  <div id="kinds"></div>
+</section>
+
+<section class="band blue" id="seating">
+  <h2>See your guests in the room</h2>
+  <p class="lead">Move the slider and change the layout to see how much floor your event needs.</p>
+  <div class="plan">
+    <form id="planner">
+      <label for="guests">Guests <output id="gout" for="guests">200</output></label>
+      <input type="range" id="guests" min="20" max="800" step="10" value="200">
+      <fieldset><legend>Layout</legend><div class="opts" id="layouts"></div></fieldset>
+      <p id="result" aria-live="polite"></p>
+      <button class="btn coral" type="button" id="use">Use this in my enquiry</button>
+      <small>Floor areas are general planning averages, aisles included. They are not measurements of our hall.</small>
+    </form>
+    <svg id="floor" viewBox="0 0 680 480" role="img" aria-label="Seating plan"></svg>
+  </div>
+</section>
+
+<section class="band" id="gallery" hidden>
+  <h2>Inside the Den</h2>
+  <div id="photos"></div>
+</section>
+
+<section class="band pale" id="dates">
+  <h2>Picking a month in Wa</h2>
+  <p class="lead">The north has one long dry season and one rainy season. If any part of your day is outdoors, the month matters.</p>
+  <div id="year" role="img" aria-label="Harmattan from December to February, hot months in March and April, rains from May to October, clear and dry in November"></div>
+  <dl id="seasons"></dl>
+</section>
+
+<section class="band" id="find">
+  <h2>Getting to Wa</h2>
+  <div class="find">
+    <dl id="facts"></dl>
+    <div id="routes"></div>
+  </div>
+</section>
+
+<section class="band coral" id="enquire">
+  <h2>Ask about a date</h2>
+  <p class="lead">Fill in what you know. Your message is written for you as you go, ready to send.</p>
+  <div class="ask">
+    <form id="form">
+      <label for="name">Your name<input id="name" autocomplete="name" required></label>
+      <label for="tel">Phone<input id="tel" type="tel" autocomplete="tel" required></label>
+      <label for="kind">Event<select id="kind"></select></label>
+      <label for="count">Guests<input id="count" type="number" min="1" inputmode="numeric"></label>
+      <label for="date">Preferred date<input id="date" type="date"></label>
+      <label for="days">How long<select id="days"><option>One day</option><option>Half a day</option><option>Two days</option><option>Three days or more</option></select></label>
+      <fieldset class="wide"><legend>Things to ask about</legend><div class="opts" id="needs"></div></fieldset>
+      <label class="wide" for="note">Anything else<textarea id="note" rows="3"></textarea></label>
+    </form>
+    <div class="slip">
+      <h3>Your message</h3>
+      <pre id="msg"></pre>
+      <div class="acts"><button class="btn" id="wa" type="button">Send on WhatsApp</button><button class="btn line" id="mail" type="button" hidden>Send by email</button><button class="btn line" id="copy" type="button">Copy</button></div>
+      <p id="status" role="status"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band blue">
+  <strong>Legends' Den</strong>
+  <p>Events centre, Wa, Upper West Region, Ghana</p>
+  <p id="social"></p>
+  <p>Website by Shitou</p>
+  <small id="credit">Event pictures are stock photos from Unsplash. They do not show Legends' Den.</small>
+</footer>
+
+<script src="details.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
